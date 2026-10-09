@@ -81,7 +81,7 @@ A full **desktop business application** built with **C# (.NET) Windows Forms** a
 **Skills used:** `C#` `.NET` `SQL Server` `ADO.NET` `3-Tier Architecture` `Transactions` `Database Design`
 
 <p>
-  <a href="https://github.com/TalalAltuwairiqi/ECMS"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+  <a href="https://github.com/TalalAltuwairiqi/E_Commerce_Management_System"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 </p>
 
 <br />
