@@ -66,6 +66,26 @@ I am committed to continuous learning and building reliable, well-structured, an
 
 ## Featured Projects
 
+### ECMS: E-Commerce Management System
+
+A full **desktop business application** built with **C# (.NET) Windows Forms** and **SQL Server**, using a strict **3-tier architecture** (Presentation, Business, Data Access) with **ADO.NET**. It manages customers, products, stock, orders and payments, and gives admins sales reports and a live dashboard.
+
+**Key Features**
+- Role-based access (Admin and Staff) with BCrypt password hashing
+- Order workflow: Pending, Processing, Shipped, Delivered or Cancelled
+- Atomic SQL transactions for orders, payments and stock, with no overselling
+- Stock tracked as a ledger of movements, with low-stock alerts
+- 9 tables, 4 views and 3 stored procedures, all queries parameterized
+- Sales reports with charts and CSV export
+
+**Skills used:** `C#` `.NET` `SQL Server` `ADO.NET` `3-Tier Architecture` `Transactions` `Database Design`
+
+<p>
+  <a href="https://github.com/TalalAltuwairiqi/ECMS"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+</p>
+
+<br />
+
 ### Console-Based Bank Management System
 
 A backend-focused, console-based banking system built in **C++** that simulates real banking operations. All core components were implemented **from scratch** using a modular system design.
@@ -100,43 +120,8 @@ A **Customer Relationship Management (CRM)** backend-focused console application
 
 <p>
   <a href="https://github.com/TalalAltuwairiqi/Console_Based-CRM-System"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
-
-</p>
-### Console-Based CRM System
-
-A **Customer Relationship Management (CRM)** backend-focused console application built in **C++**, designed to manage customer data and system users while enforcing role-based access control and structured program logic. Implemented from scratch with a modular design and file-based data handling.
-
-**Key Features**
-- Customer data management
-- System user management
-- Role-based access control
-- File-based data handling
-- Modular design
-
-**Skills used:** `Backend Development` `C++` `Software Architecture` `OOP` `Problem Solving`
-
-<p>
-  <a href="https://github.com/TalalAltuwairiqi/Console_Based-CRM-System"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 </p>
 
-<br />
-
-### Online Store Database
-
-A **relational database for an online store**, designed and implemented using **Microsoft SQL Server**. The project focuses on structured data modeling, relationships between entities, and database design for an e-commerce system.
-
-**Key Features**
-- Relational database design
-- Customers, products, orders, and related entities
-- Primary and foreign key relationships
-- Structured data organization
-- SQL Server database implementation
-
-**Skills used:** `SQL` `Microsoft SQL Server` `Database Design` `Relational Databases` `Data Modeling`
-
-<p>
-  <a href="https://github.com/TalalAltuwairiqi/Online-Store-Database"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
-</p>
 ---
 
 ## Contact Me
