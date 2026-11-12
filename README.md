@@ -4,7 +4,7 @@
   <img src="talal-photo.png" width="180" alt="Talal Altuwairiqi" />
 </p>
 
-<h3 align="center">Senior Computer Science Student | Back-End Development | .NET | SQL</h3>
+<h3 align="center">Senior Computer Science Student | Full Stack Developer  | C# · ASP.NET Core · REST APIs · SQL Server |</h3>
 
 <p align="center">
   <em>Solving real-world problems with well-structured systems and thoughtful technical approaches.</em>
