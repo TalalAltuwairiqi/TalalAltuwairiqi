@@ -66,6 +66,25 @@ I am committed to continuous learning and building reliable, well-structured, an
 
 ## Featured Projects
 
+### Bank CRM System
+
+A full-stack **Customer Relationship Management (CRM)** system for a bank, built with a **Spring Boot** REST API, an **Angular** web app and a **SQL Server** database. It started as a C++ console application and was rebuilt as a modern web application with secure, permission-based access.
+
+**Key Features**
+- Client management with search and account details
+- Deposits, withdrawals and transfers with live preview and receipts
+- Role-based access control enforced by the API and the interface
+- User management, login audit trail and currency exchange
+- Dashboard with activity charts, plus light and dark themes
+
+**Skills used:** `Java` `Spring Boot` `REST APIs` `Angular` `TypeScript` `SQL Server` `JPA` `Security` `Testing`
+
+<p>
+  <a href="https://github.com/TalalAltuwairiqi/Console_Based-CRM-System"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+</p>
+
+<br />
+
 ### ECMS: E-Commerce Management System
 
 A full **desktop business application** built with **C# (.NET) Windows Forms** and **SQL Server**, using a strict **3-tier architecture** (Presentation, Business, Data Access) with **ADO.NET**. It manages customers, products, stock, orders and payments, and gives admins sales reports and a live dashboard.
@@ -101,25 +120,6 @@ A backend-focused, console-based banking system built in **C++** that simulates 
 
 <p>
   <a href="https://github.com/TalalAltuwairiqi/Console-Based-Bank-Managment-System"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
-</p>
-
-<br />
-
-### Bank CRM System
-
-A full-stack **Customer Relationship Management (CRM)** system for a bank, built with a **Spring Boot** REST API, an **Angular** web app and a **SQL Server** database. It started as a C++ console application and was rebuilt as a modern web application with secure, permission-based access.
-
-**Key Features**
-- Client management with search and account details
-- Deposits, withdrawals and transfers with live preview and receipts
-- Role-based access control enforced by the API and the interface
-- User management, login audit trail and currency exchange
-- Dashboard with activity charts, plus light and dark themes
-
-**Skills used:** `Java` `Spring Boot` `REST APIs` `Angular` `TypeScript` `SQL Server` `JPA` `Security` `Testing`
-
-<p>
-  <a href="https://github.com/TalalAltuwairiqi/Console_Based-CRM-System"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 </p>
 
 ---
