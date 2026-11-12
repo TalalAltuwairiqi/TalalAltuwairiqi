@@ -105,18 +105,18 @@ A backend-focused, console-based banking system built in **C++** that simulates 
 
 <br />
 
-### Console-Based CRM System
+### Bank CRM System
 
-A **Customer Relationship Management (CRM)** backend-focused console application built in **C++**, designed to manage customer data and system users while enforcing role-based access control and structured program logic. Implemented from scratch with a modular design and file-based data handling.
+A full-stack **Customer Relationship Management (CRM)** system for a bank, built with a **Spring Boot** REST API, an **Angular** web app and a **SQL Server** database. It started as a C++ console application and was rebuilt as a modern web application with secure, permission-based access.
 
 **Key Features**
-- Customer data management
-- System user management
-- Role-based access control
-- File-based data handling
-- Modular design
+- Client management with search and account details
+- Deposits, withdrawals and transfers with live preview and receipts
+- Role-based access control enforced by the API and the interface
+- User management, login audit trail and currency exchange
+- Dashboard with activity charts, plus light and dark themes
 
-**Skills used:** `Backend Development` `C++` `Software Architecture` `OOP` `Problem Solving`
+**Skills used:** `Java` `Spring Boot` `REST APIs` `Angular` `TypeScript` `SQL Server` `JPA` `Security` `Testing`
 
 <p>
   <a href="https://github.com/TalalAltuwairiqi/Console_Based-CRM-System"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
