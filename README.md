@@ -80,6 +80,7 @@ The official platform for **Rimal Tech (رمال تك)**, the tech track of Rima
 
 <p>
   <a href="https://github.com/TalalAltuwairiqi/Rimal-Tech-Activity-Management-Platform"><img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View project" /></a>
+  <a href="https://rimaltech-x.com"><img src="https://img.shields.io/badge/Visit%20the%20Website-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit the website" /></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" height="6" alt="" />
