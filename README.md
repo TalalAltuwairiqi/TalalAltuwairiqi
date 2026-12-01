@@ -71,16 +71,16 @@ I am committed to continuous learning and building reliable, well-structured, an
 <h2 align="center">Rimal Tech Activity Management Platform | <a href="https://rimaltech-x.com">rimaltech-x.com</a></h2>
 
 <p>
-  <img src="assets/rimal-tech-home-english.png" width="100%" alt="Rimal Tech website home page" />
+  <img src="assets/rimal-tech-home-english.png" width="100%" alt="Rimal Tech platform home page" />
 </p>
 
-The official platform for **Rimal Tech (رمال تك)**, the tech track of Rimal X: a bilingual public website for activities, registration and QR tickets, and a team dashboard for managing activities, registrations and check-in.
+The official platform for **Rimal Tech (رمال تك)**, the tech track of Rimal X, with a bilingual public side for activities, registration and QR tickets, and a team dashboard for managing activities, registrations and check-in.
 
 **Skills used:** `C#` `ASP.NET Core` `SQL Server` `EF Core` `TypeScript` `Vite` `Azure` `Security` `Testing`
 
 <p>
   <a href="https://github.com/TalalAltuwairiqi/Rimal-Tech-Activity-Management-Platform"><img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View project" /></a>
-  <a href="https://rimaltech-x.com"><img src="https://img.shields.io/badge/Visit%20the%20Website-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit the website" /></a>
+  <a href="https://rimaltech-x.com"><img src="https://img.shields.io/badge/Visit%20the%20Platform-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit the platform" /></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" height="6" alt="" />
