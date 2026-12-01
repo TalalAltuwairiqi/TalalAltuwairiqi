@@ -76,6 +76,8 @@ I am committed to continuous learning and building reliable, well-structured, an
 
 The official platform for **Rimal Tech (رمال تك)**, the tech track of Rimal X: a bilingual public website for activities, registration and QR tickets, and a team dashboard for managing activities, registrations and check-in.
 
+**Website:** [rimaltech-x.com](https://rimaltech-x.com)
+
 **Skills used:** `C#` `ASP.NET Core` `SQL Server` `EF Core` `TypeScript` `Vite` `Azure` `Security` `Testing`
 
 <p>
