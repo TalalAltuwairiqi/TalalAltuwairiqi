@@ -71,7 +71,7 @@ I am committed to continuous learning and building reliable, well-structured, an
 ### Rimal Tech Activity Management Platform
 
 <p>
-  <img src="assets/rimal-tech-home.png" width="100%" alt="Rimal Tech website home page" />
+  <img src="assets/rimal-tech-home-english.png" width="100%" alt="Rimal Tech website home page" />
 </p>
 
 The official platform for **Rimal Tech (رمال تك)**, the tech track of Rimal X: a bilingual public website for activities, registration and QR tickets, and a team dashboard for managing activities, registrations and check-in.
