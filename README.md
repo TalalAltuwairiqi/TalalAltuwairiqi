@@ -66,6 +66,24 @@ I am committed to continuous learning and building reliable, well-structured, an
 
 ## Featured Projects
 
+<img src="assets/divider.svg" width="100%" height="6" alt="" />
+
+### Rimal Tech Activity Management Platform
+
+<p>
+  <img src="assets/rimal-tech-home.png" width="100%" alt="Rimal Tech website home page" />
+</p>
+
+The official platform for **Rimal Tech (رمال تك)**, the tech track of Rimal X: a bilingual public website for activities, registration and QR tickets, and a team dashboard for managing activities, registrations and check-in.
+
+**Skills used:** `C#` `ASP.NET Core` `SQL Server` `EF Core` `TypeScript` `Vite` `Azure` `Security` `Testing`
+
+<p>
+  <a href="https://github.com/TalalAltuwairiqi/Rimal-Tech-Activity-Management-Platform"><img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View project" /></a>
+</p>
+
+<img src="assets/divider.svg" width="100%" height="6" alt="" />
+
 ### Bank CRM System
 
 A full-stack **Customer Relationship Management (CRM)** system for a bank, built with a **Spring Boot** REST API, an **Angular** web app and a **SQL Server** database. It started as a C++ console application and was rebuilt as a modern web application with secure, permission-based access.
@@ -83,7 +101,7 @@ A full-stack **Customer Relationship Management (CRM)** system for a bank, built
   <a href="https://github.com/TalalAltuwairiqi/Console_Based-CRM-System"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 </p>
 
-<br />
+<img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 ### ECMS: E-Commerce Management System
 
@@ -103,7 +121,7 @@ A full **desktop business application** built with **C# (.NET) Windows Forms** a
   <a href="https://github.com/TalalAltuwairiqi/E_Commerce_Management_System"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 </p>
 
-<br />
+<img src="assets/divider.svg" width="100%" height="6" alt="" />
 
 ### Console-Based Bank Management System
 
