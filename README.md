@@ -68,15 +68,13 @@ I am committed to continuous learning and building reliable, well-structured, an
 
 <img src="assets/divider.svg" width="100%" height="6" alt="" />
 
-### Rimal Tech Activity Management Platform
+<h2 align="center">Rimal Tech Activity Management Platform | <a href="https://rimaltech-x.com">rimaltech-x.com</a></h2>
 
 <p>
   <img src="assets/rimal-tech-home-english.png" width="100%" alt="Rimal Tech website home page" />
 </p>
 
 The official platform for **Rimal Tech (رمال تك)**, the tech track of Rimal X: a bilingual public website for activities, registration and QR tickets, and a team dashboard for managing activities, registrations and check-in.
-
-**Website:** [rimaltech-x.com](https://rimaltech-x.com)
 
 **Skills used:** `C#` `ASP.NET Core` `SQL Server` `EF Core` `TypeScript` `Vite` `Azure` `Security` `Testing`
 
